@@ -1,5 +1,3 @@
-# Ammo Physics
-
 ## Table of contents
 1. [What Is Ammo Physics?](#description)
 2. [Units of Measurement](#units)
